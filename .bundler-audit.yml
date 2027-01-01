@@ -1,0 +1,6 @@
+ignore:
+  # rack-protection, les failles ne s'appliquent pas à sidekik 6.5.12
+  - GHSA-pf75-2v58-7mxg
+  - GHSA-vvhm-j6m8-64cw
+  # rdoc windows seulement
+  - GHSA-r7hm-9qmr-qfh4

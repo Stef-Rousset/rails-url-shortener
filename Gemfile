@@ -13,7 +13,7 @@ gem "sprockets-rails"
 gem "pg", "~> 1.1"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", ">= 6.3.1"
+gem "puma", "~> 7.2.4"
 
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails"
@@ -53,8 +53,9 @@ gem 'caxlsx_rails'
 gem "tzinfo-data", platforms: %i[ mingw mswin x64_mingw jruby ]
 
 # Reduces boot times through caching; required in config/boot.rb
-gem "bootsnap", require: false
-
+gem "bootsnap", '>= 1.27.1', require: false
+# needed for bootsnap
+gem 'mutex_m'
 # deal with rss feeds [https://github.com/ruby/rss]
 gem 'rss'
 
@@ -98,6 +99,7 @@ gem 'thor', '1.4.0'
 # [https://github.com/floraison/fugit]
 gem 'fugit', '1.11.1'
 
+gem 'oauth2', ">= 2.1.0"
 # google omniauth [https://github.com/zquestz/omniauth-google-oauth2]
 gem 'omniauth-google-oauth2'
 
@@ -111,6 +113,8 @@ gem "faraday", '~> 2.14', '>= 2.14.1'
 
 # [https://github.com/sparklemotion/nokogiri]
 gem 'nokogiri', '~> 1.19', '>= 1.19.1'
+
+gem "json", ">= 2.19.9", "< 3.0"
 
 group :development, :test do
   # Debug [https://github.com/deivid-rodriguez/byebug]
