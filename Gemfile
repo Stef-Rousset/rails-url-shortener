@@ -1,10 +1,10 @@
 source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby "3.3.4"
+ruby "3.4.7"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 7.2.0", ">= 7.2.3"
+gem "rails", "~> 7.2.4"
 
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
 gem "sprockets-rails"
@@ -70,8 +70,11 @@ gem "ruby-openai"
 # Use Sass to process CSS
 # gem "sassc-rails"
 
-#import excel files [https://github.com/roo-rb/roo]
+# import excel files [https://github.com/roo-rb/roo]
 gem "roo", "~> 2.10.0"
+
+# needed for roo
+gem "csv"
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
@@ -116,6 +119,8 @@ group :development, :test do
   gem 'rspec-rails', '~> 6.0.0'
   # data for tests [https://github.com/thoughtbot/factory_bot_rails]
   gem "factory_bot_rails"
+  # needed for factory_bot_rails
+  gem "observer"
 end
 
 group :development do
