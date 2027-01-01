@@ -10,8 +10,9 @@ class HandleOpenai
   def get_word_checked
     begin
       response = client.chat(
-        parameters: { model: 'gpt-4o-mini-2024-07-18',
+        parameters: { model: 'gpt-6-luna',
                       messages: [{ role: 'user', content: sentence_to_send }],
+                      reasoning_effort: 'none',
                       temperature: 0.7 }
       )
       response.dig('choices', 0, 'message', 'content')
